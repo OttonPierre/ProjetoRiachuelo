@@ -53,7 +53,7 @@ function Login() {
         <div className="hero-content">
           <h1>
             {modoCadastro ? 'Criar ' : 'Acesso ao '}
-            <span>{modoCadastro ? 'Conta.' : 'Sistema.'}</span>
+            <span>{modoCadastro ? 'Conta' : 'Sistema'}</span>
           </h1>
           <p>
             {modoCadastro

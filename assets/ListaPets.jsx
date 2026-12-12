@@ -8,7 +8,7 @@ const CONFIG = {
   adocao: {
     endpoint: '/api/adocoes/',
     titulo: 'Animais para ',
-    destaque: 'Adoção.',
+    destaque: 'Adoção',
     subtitulo: 'Conheça os pets que estão esperando por um novo lar amoroso em Riachuelo.',
     ctaTexto: 'Divulgar Pet para Adoção',
     ctaRota: '/cadastrar-adocao',
@@ -21,7 +21,7 @@ const CONFIG = {
   desaparecidos: {
     endpoint: '/api/desaparecidos/',
     titulo: 'Pets ',
-    destaque: 'Desaparecidos.',
+    destaque: 'Desaparecidos',
     subtitulo: 'Ajude a reunir esses animais com suas famílias. Se tiver alguma informação, entre em contato.',
     ctaTexto: 'Alertar Pet Desaparecido',
     ctaRota: '/cadastrar-desaparecido',
