@@ -3,22 +3,19 @@ import path from 'path';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  base: '/static/', // This should match Django's settings.STATIC_URL
+  base: '/static/',
   plugins: [react()],
   build: {
-    // Where Vite will save its output files.
-    // This should be something in your settings.STATICFILES_DIRS
-    outDir: path.resolve(__dirname, './static'),
-    emptyOutDir: false, // Preserve the outDir to not clobber Django's other files.
-    manifest: "manifest.json",
+    outDir: path.resolve(import.meta.dirname, './static'),
+    emptyOutDir: false,
+    manifest: 'manifest.json',
     rollupOptions: {
       input: {
-        'index': path.resolve(__dirname, './assets/index.jsx'),
+        index: path.resolve(import.meta.dirname, './assets/index.jsx'),
       },
       output: {
-        // Output JS bundles to js/ directory with -bundle suffix
-        entryFileNames: `js/[name]-bundle.js`,
-        assetFileNames: `css/[name]-bundle.[ext]`,
+        entryFileNames: 'js/[name]-bundle.js',
+        assetFileNames: 'css/[name]-bundle.[ext]',
       },
     },
   },
