@@ -69,6 +69,7 @@ cp .env.example .env
 | :--- | :--- | :--- |
 | `SECRET_KEY` | Chave secreta usada pelo Django | `django-insecure-chave-local` |
 | `DEBUG` | Modo de depuração (`True` apenas local) | `True` |
+| `ALLOWED_HOSTS` | Lista de domínios ou IPs autorizados a acessar a aplicação, separados por vírgula e sem espaços.  | `localhost,127.0.0.1` |
 
 ## 5. Arquitetura
 
