@@ -22,7 +22,7 @@ class Animal(models.Model):
     porte = models.CharField(max_length=2, choices=PORTE_CHOICES)
     sexo = models.CharField(max_length=1, choices=SEXO_CHOICES)
     descricao_animal = models.TextField(max_length=200, default='Sem Descrição.')
-    foto = models.ImageField(upload_to='animais/', blank=True, null=True)
+    foto = models.ImageField(upload_to='animais/')
 
     def __str__(self):
         return f'{self.nome} ({self.especie})'
