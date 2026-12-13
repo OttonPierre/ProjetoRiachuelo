@@ -18,7 +18,7 @@ Plataforma web para apoiar a comunidade de Riachuelo na divulgação de animais 
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/OttonPierre/ProjetoRiachuelo.git
+git clone [https://github.com/OttonPierre/ProjetoRiachuelo.git](https://github.com/OttonPierre/ProjetoRiachuelo.git)
 cd ProjetoRiachuelo
 ```
 
@@ -40,7 +40,15 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 3. Preparar o banco de dados e criar um administrador
+### 3. Configurar variáveis de ambiente (`.env`)
+
+Copie o arquivo de exemplo na raiz do projeto para criar a configuração local (detalhes sobre `SECRET_KEY` e `DEBUG` no [Manual Técnico](docs/manual-tecnico.md)):
+
+```bash
+cp .env.example .env
+```
+
+### 4. Preparar o banco de dados e criar um administrador
 
 ```bash
 python manage.py migrate
@@ -49,7 +57,7 @@ python manage.py createsuperuser
 
 > **Importante:** o login do site utiliza e-mail e senha. Ao criar o superusuário, preencha o campo "Email address" com um e-mail válido.
 
-### 4. Executar o servidor
+### 5. Executar o servidor
 
 ```bash
 python manage.py runserver
