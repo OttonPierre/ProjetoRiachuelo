@@ -13,14 +13,15 @@ Plataforma web para apoiar a comunidade de Riachuelo na divulgação de animais 
 * **Sistema Operacional:** Windows, Linux ou macOS (Node.js 18+ necessário apenas para recompilar alterações em `assets/`)
 
 ## 3. Instalação
-### 1. Clonar o repositório
+
+**3.1. Clonar o repositório**
 Baixa o código-fonte do projeto e acessa a pasta criada (`ProjetoRiachuelo`).
 ```bash
-git clone https://github.com/OttonPierre/ProjetoRiachuelo.git
+git clone [https://github.com/OttonPierre/ProjetoRiachuelo.git](https://github.com/OttonPierre/ProjetoRiachuelo.git)
 cd ProjetoRiachuelo
 ```
 
-### 2. Criar e ativar o ambiente virtual
+**3.2. Criar e ativar o ambiente virtual**
 Cria um ambiente isolado para os pacotes Python. Ao ativar, o prefixo `(venv)` aparece no início da linha do terminal.
 - **Windows (PowerShell):**
   ```powershell
@@ -33,30 +34,30 @@ Cria um ambiente isolado para os pacotes Python. Ao ativar, o prefixo `(venv)` a
   source venv/bin/activate
   ```
 
-### 3. Instalar dependências Python
-Instala o Django, Django REST Framework, Pillow e demais bibliotecas listadas no `requirements.txt` sem exibir erros no terminal.
+**3.3. Instalar dependências Python**
+Instala o Django, Django REST Framework, Pillow e demais bibliotecas listadas no `requirements.txt`.
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Preparar banco de dados e administrador
-Cria as tabelas no banco SQLite (exibindo `OK` para cada migração) e registra a conta de administrador (`Superuser created successfully.`).
+**3.4. Configurar ambiente, banco de dados e administrador**
+Cria o arquivo de variáveis locais, gera as tabelas no SQLite (`OK`) e cria o administrador (`Superuser created successfully.`).
 ```bash
+cp .env.example .env
 python manage.py migrate
 python manage.py createsuperuser
 ```
 
-### 5. Validar e iniciar o servidor
-Confirma que não há pendências de configuração (`System check identified no issues`) e sobe o servidor local em `http://127.0.0.1:8000/`.
+**3.5. Validar e iniciar o servidor**
+Confirma que não há pendências (`System check identified no issues`) e sobe o servidor em `http://127.0.0.1:8000/`.
 ```bash
 python manage.py check
 python manage.py runserver
 ```
-- **Aplicação web:** `http://127.0.0.1:8000/` | **Admin:** `http://127.0.0.1:8000/admin/`
 
-*(Opcional: caso altere arquivos React em `assets/`, execute `npm install && npm run build` para atualizar `static/`.)*
+- **Aplicação web:** `http://127.0.0.1:8000/`| **Admin:** `http://127.0.0.1:8000/admin/`
 
-## 4. Configuração (`.env`)
+## 4. Configuração
 
 Nenhuma senha ou chave de produção deve ser versionada. Para configurar o ambiente local, copie o arquivo de exemplo na raiz do projeto:
 
