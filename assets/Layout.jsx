@@ -44,6 +44,15 @@ function Layout({ children }) {
         </nav>
 
         <div className="nav-action">
+          <a
+            href="https://ottonpierre.github.io/ProjetoRiachuelo/docs/manual-usuario.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-help"
+            title="Manual do Usuário"
+          >
+            Ajuda
+          </a>
           {token ? (
             <button className="btn-primary" onClick={handleLogout}>
               Sair
