@@ -6,7 +6,6 @@ Plataforma web para apoiar a comunidade de Riachuelo na divulgação de animais 
 - **Repositório:** https://github.com/OttonPierre/ProjetoRiachuelo
 
 ## Documentação
-## Documentação
 - [Manual Técnico Completo](docs/manual-tecnico.md) — Informações como a arquitetura do projeto, o modelo de dados da plataforma e a solução de possíveis problemas.
 - [Manual do Usuário](docs/manual-usuario.pdf) — Guia de uso do sistema.
 ## Tecnologias
