@@ -1,6 +1,6 @@
 # Manual Técnico — S.O.S Animais de Riachuelo
 
-Documentação técnica de arquitetura, instalação, configuração, modelo de dados, endpoints e manutenção do sistema.
+Documentação técnica de arquitetura, instalação, configuração, modelo de dados e solução de possíveis problemas.
 
 ## 1. Visão Geral
 
