@@ -6,14 +6,14 @@ Plataforma web para apoiar a comunidade de Riachuelo na divulgação de animais 
 - **Repositório:** https://github.com/OttonPierre/ProjetoRiachuelo
 
 ## Documentação
-- [Manual Técnico Completo](docs/manual-tecnico.md) — Informações como a arquitetura do projeto, o modelo de dados da plataforma e a solução de possíveis problemas.
+- [Manual Técnico](docs/manual-tecnico.md) — Informações como a arquitetura do projeto, o modelo de dados da plataforma e a solução de possíveis problemas.
 - [Manual do Usuário](docs/manual-usuario.pdf) — Guia de uso do sistema.
 ## Tecnologias
 
 - **Backend:** Python 3.10+, Django 5.2, Django REST Framework, Pillow, SQLite
 - **Frontend:** React 19, React Router 7, Vite 8
 
-## Instalação rápida (do zero)
+## Instalação rápida
 
 ### 1. Clonar o repositório
 
